@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>Zidan Fauzan Raffi - Network Engineer & IT Support</title>
+
+      <!-- 1. Tailwind CSS CDN (Wajib paling atas) -->
+      <script src="https://cdn.tailwindcss.com"></script>
+
+      <!-- 2. Tailwind Custom Config -->
+      <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                brandDark: "#0B0F19",
+                brandCard: "#111827",
+                brandBorder: "#1F293D",
+                brandAccent: "#10B981",
+                brandBlue: "#06B6D4",
+              },
+              fontFamily: {
+                sans: ["Inter", "sans-serif"],
+                mono: ["JetBrains Mono", "monospace"],
+              },
+            },
+          },
+        };
+      </script>
+
+      <!-- 3. FontAwesome Icons -->
+      <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      />
+
+      <!-- 4. Google Fonts -->
+      <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet"
+      />
+
+      <!-- 5. Custom CSS Lu -->
+      <link rel="stylesheet" href="css/style.css" />
+    </head>
+  </head>
+  <body
+    class="bg-brandDark text-slate-300 font-sans antialiased selection:bg-brandAccent selection:text-brandDark"
+  >
+    <!-- NAVIGASI BAR -->
+    <nav
+      class="fixed top-0 left-0 w-full bg-brandDark/80 backdrop-blur-md border-b border-brandBorder z-50"
+    >
+      <div
+        class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between"
+      >
+        <a
+          href="#"
+          class="font-mono text-lg font-bold text-white tracking-wider flex items-center gap-2"
+        >
+          <span class="text-brandAccent">&gt;</span> zidan_raffi<span
+            class="animate-pulse text-brandAccent"
+            >_</span
+          >
+        </a>
+        <div class="hidden md:flex items-center gap-6 font-mono text-sm">
+          <a href="#about" class="hover:text-brandAccent transition-colors"
+            >/about</a
+          >
+          <a href="#skills" class="hover:text-brandAccent transition-colors"
+            >/skills</a
+          >
+          <a href="#projects" class="hover:text-brandAccent transition-colors"
+            >/projects</a
+          >
+          <a href="#experience" class="hover:text-brandAccent transition-colors"
+            >/experience</a
+          >
+          <a
+            href="#certifications"
+            class="hover:text-brandAccent transition-colors"
+            >/certs</a
+          >
+        </div>
+        <a
+          href="mailto:zidanraffi9876@gmail.com"
+          class="font-mono text-xs border border-brandAccent text-brandAccent px-4 py-2 rounded hover:bg-brandAccent/10 transition"
+        >
+          PING ME
+        </a>
+      </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto px-4 pt-24 pb-16">
+      <!-- HERO SECTION -->
+      <section id="about" class="py-16 md:py-24 border-b border-brandBorder">
+        <div class="grid md:grid-cols-3 gap-8 items-center">
+          <div class="md:col-span-2 space-y-6">
+            <div
+              class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brandAccent/10 border border-brandAccent/30 text-brandAccent text-xs font-mono"
+            >
+              <span
+                class="w-2 h-2 rounded-full bg-brandAccent animate-ping"
+              ></span>
+              Status: Preparing for Cisco CCNA 200-301
+            </div>
+            <h1
+              class="text-4xl md:text-6xl font-extrabold text-white tracking-tight"
+            >
+              Zidan Fauzan Raffi
+            </h1>
+            <h2 class="text-xl md:text-2xl font-mono text-brandBlue">
+              Network Engineer & IT Infrastructure Support
+            </h2>
+            <p class="text-slate-400 leading-relaxed max-w-2xl">
+              Bachelor of IT graduate (GPA 3.61) with hands-on experience in
+              enterprise IT support, Cisco & MikroTik network configurations,
+              data center cabling deployment, and virtualization
+              (Proxmox/Debian). Experienced in SLA-bound Incident Management &
+              enterprise ticketing (iTop).
+            </p>
+
+            <div
+              class="flex flex-wrap gap-4 text-xs font-mono text-slate-400 pt-2"
+            >
+              <span
+                ><i class="fa-solid fa-location-dot text-brandAccent mr-1"></i>
+                Bekasi, West Java</span
+              >
+              <span
+                ><i
+                  class="fa-solid fa-graduation-cap text-brandAccent mr-1"
+                ></i>
+                Ubhara Jaya (B.IT)</span
+              >
+              <span
+                ><i class="fa-solid fa-envelope text-brandAccent mr-1"></i>
+                zidanraffi9876@gmail.com</span
+              >
+            </div>
+
+            <div class="flex items-center gap-4 pt-4">
+              <a
+                href="mailto:zidanraffi9876@gmail.com"
+                class="bg-brandAccent text-brandDark font-semibold px-5 py-2.5 rounded hover:bg-emerald-400 transition flex items-center gap-2"
+              >
+                <i class="fa-solid fa-envelope"></i> Contact Me
+              </a>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                class="border border-brandBorder bg-brandCard px-4 py-2.5 rounded text-slate-300 hover:border-brandBlue hover:text-white transition"
+              >
+                <i class="fa-brands fa-linkedin text-lg"></i>
+              </a>
+              <a
+                href="https://github.com"
+                target="_blank"
+                class="border border-brandBorder bg-brandCard px-4 py-2.5 rounded text-slate-300 hover:border-brandBlue hover:text-white transition"
+              >
+                <i class="fa-brands fa-github text-lg"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Terminal Widget -->
+          <div
+            class="bg-brandCard border border-brandBorder rounded-lg p-4 font-mono text-xs shadow-2xl"
+          >
+            <div
+              class="flex items-center gap-2 pb-3 mb-3 border-b border-brandBorder text-slate-500"
+            >
+              <span class="w-3 h-3 rounded-full bg-red-500/80"></span>
+              <span class="w-3 h-3 rounded-full bg-yellow-500/80"></span>
+              <span class="w-3 h-3 rounded-full bg-green-500/80"></span>
+              <span class="ml-2 text-slate-400">zidan@edge-router:~#</span>
+            </div>
+            <div class="space-y-2 text-slate-300">
+              <p>
+                <span class="text-brandAccent">zidan@edge-router:~$</span> show
+                system info
+              </p>
+              <p class="text-slate-400">----------------------------------</p>
+              <p>
+                <span class="text-brandBlue">OS:</span> Linux Debian / RouterOS
+              </p>
+              <p>
+                <span class="text-brandBlue">Core Vendor:</span> Cisco &
+                MikroTik
+              </p>
+              <p><span class="text-brandBlue">Hypervisor:</span> Proxmox VE</p>
+              <p>
+                <span class="text-brandBlue">Monitoring:</span> Zabbix & Grafana
+              </p>
+              <p>
+                <span class="text-brandBlue">Tunneling:</span> Cloudflare Tunnel
+              </p>
+              <p class="pt-2">
+                <span class="text-brandAccent">zidan@edge-router:~$</span>
+                <span class="animate-pulse">_</span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS SECTION -->
+      <section id="skills" class="py-16 border-b border-brandBorder">
+        <h2
+          class="text-2xl font-mono font-bold text-white mb-8 flex items-center gap-3"
+        >
+          <span class="text-brandAccent">#</span> Technical Skills Matrix
+        </h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div
+            class="bg-brandCard border border-brandBorder p-6 rounded-lg hover:border-brandAccent/50 transition"
+          >
+            <div class="text-brandAccent text-2xl mb-4">
+              <i class="fa-solid fa-network-wired"></i>
+            </div>
+            <h3 class="font-bold text-white mb-2">Routing & Switching</h3>
+            <ul class="text-sm space-y-1.5 text-slate-400 font-mono">
+              <li>• Cisco IOS CLI</li>
+              <li>• MikroTik RouterOS</li>
+              <li>• VLAN & Trunking</li>
+              <li>• TCP/IP Subnetting</li>
+              <li>• Physical Deployment</li>
+            </ul>
+          </div>
+          <div
+            class="bg-brandCard border border-brandBorder p-6 rounded-lg hover:border-brandAccent/50 transition"
+          >
+            <div class="text-brandBlue text-2xl mb-4">
+              <i class="fa-solid fa-server"></i>
+            </div>
+            <h3 class="font-bold text-white mb-2">Systems & Virtualization</h3>
+            <ul class="text-sm space-y-1.5 text-slate-400 font-mono">
+              <li>• Proxmox VE Lab</li>
+              <li>• Linux (Debian/Ubuntu)</li>
+              <li>• Active Directory Admin</li>
+            </ul>
+          </div>
+          <div
+            class="bg-brandCard border border-brandBorder p-6 rounded-lg hover:border-brandAccent/50 transition"
+          >
+            <div class="text-emerald-400 text-2xl mb-4">
+              <i class="fa-solid fa-chart-line"></i>
+            </div>
+            <h3 class="font-bold text-white mb-2">Monitoring & Tools</h3>
+            <ul class="text-sm space-y-1.5 text-slate-400 font-mono">
+              <li>• Zabbix</li>
+              <li>• Grafana</li>
+              <li>• Ticketing System</li>
+              <li>• GNS3</li>
+            </ul>
+          </div>
+          <div
+            class="bg-brandCard border border-brandBorder p-6 rounded-lg hover:border-brandAccent/50 transition"
+          >
+            <div class="text-cyan-400 text-2xl mb-4">
+              <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <h3 class="font-bold text-white mb-2">Protocols & Tunnels</h3>
+            <ul class="text-sm space-y-1.5 text-slate-400 font-mono">
+              <li>• OSPF Dynamic Routing</li>
+              <li>• BGP Fundamentals</li>
+              <li>• Wireguard Site-to-Site VPN</li>
+              <li>• Cloudflare Tunnel</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS SECTION -->
+      <section id="projects" class="py-16 border-b border-brandBorder">
+        <h2
+          class="text-2xl font-mono font-bold text-white mb-8 flex items-center gap-3"
+        >
+          <span class="text-brandAccent">#</span> Featured Infrastructure
+          Projects
+        </h2>
+        <div class="space-y-8">
+          <div
+            class="bg-brandCard border border-brandBorder rounded-lg p-6 md:p-8"
+          >
+            <div class="grid md:grid-cols-3 gap-6">
+              <div class="md:col-span-2 space-y-4">
+                <span
+                  class="text-xs font-mono text-brandBlue border border-brandBlue/30 bg-brandBlue/10 px-2.5 py-1 rounded"
+                  >Enterprise Data Center</span
+                >
+                <h3 class="text-xl font-bold text-white">
+                  Juniper MX-10008 Physical Infrastructure Deployment
+                </h3>
+                <p class="text-sm text-slate-400">
+                  Eksekusi instalasi fisik dan pemasangan rack-mount router
+                  kelas *core enterprise* Juniper MX-10008 di Data Center Telkom
+                  Bekasi.
+                </p>
+                <div
+                  class="bg-brandDark/50 p-4 rounded border border-brandBorder space-y-2 text-sm"
+                >
+                  <p class="font-semibold text-brandAccent font-mono">
+                    &gt; Key Highlights & Troubleshooting:
+                  </p>
+                  <ul
+                    class="list-disc list-inside text-slate-400 space-y-1 text-xs"
+                  >
+                    <li>
+                      Pengelolaan kabel fiber optik dan ethernet berdensitas
+                      tinggi dengan standar pelabelan terstruktur (100%
+                      compliance).
+                    </li>
+                    <li>
+                      Verifikasi jalur kelistrikan DC dan pengujian interkoneksi
+                      hardware sebelum tahap penyelarasan konfigurasi tim
+                      Network Engineering.
+                    </li>
+                  </ul>
+                </div>
+                <div
+                  class="flex flex-wrap gap-2 text-xs font-mono text-slate-300"
+                >
+                  <span
+                    class="bg-brandDark px-2.5 py-1 rounded border border-brandBorder"
+                    >Juniper MX-10008</span
+                  >
+                  <span
+                    class="bg-brandDark px-2.5 py-1 rounded border border-brandBorder"
+                    >Fiber Optics</span
+                  >
+                  <span
+                    class="bg-brandDark px-2.5 py-1 rounded border border-brandBorder"
+                    >Structured Cabling</span
+                  >
+                  <span
+                    class="bg-brandDark px-2.5 py-1 rounded border border-brandBorder"
+                    >Rack-Mounting</span
+                  >
+                </div>
+              </div>
+              <div
+                class="bg-brandDark border border-brandBorder rounded flex flex-col items-center justify-center p-6 text-center"
+              >
+                <i class="fa-solid fa-server text-4xl text-brandBlue mb-2"></i>
+                <span class="text-xs font-mono text-slate-400"
+                  >Location: Telkom Bekasi DC</span
+                >
+                <span class="text-xs font-mono text-brandAccent mt-1"
+                  >Status: Completed (Dec 2025)</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE SECTION -->
+      <section id="experience" class="py-16 border-b border-brandBorder">
+        <h2
+          class="text-2xl font-mono font-bold text-white mb-8 flex items-center gap-3"
+        >
+          <span class="text-brandAccent">#</span> Work Experience
+        </h2>
+        <div class="relative border-l border-brandBorder ml-4 space-y-8">
+          <div class="ml-6 relative">
+            <span
+              class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-brandAccent border-4 border-brandDark"
+            ></span>
+            <div class="bg-brandCard border border-brandBorder p-6 rounded-lg">
+              <div
+                class="flex flex-wrap justify-between items-start gap-2 mb-2"
+              >
+                <div>
+                  <h3 class="text-lg font-bold text-white">
+                    Service Desk Analyst
+                  </h3>
+                  <p class="text-sm font-mono text-brandBlue">
+                    PT Lintasarta — Project: Bank Indonesia
+                  </p>
+                </div>
+                <span
+                  class="text-xs font-mono text-slate-400 bg-brandDark px-3 py-1 rounded border border-brandBorder"
+                  >Apr 2026 – Present</span
+                >
+              </div>
+              <ul
+                class="list-disc list-inside text-sm text-slate-400 space-y-1.5 mt-3"
+              >
+                <li>
+                  Menangani dan menyelesaikan rata-rata **8 tiket insiden
+                  harian** sesuai dengan SLA ketat.
+                </li>
+                <li>
+                  Dukungan teknis langsung (on-site support) di berbagai gedung
+                  fasilitas BI.
+                </li>
+                <li>
+                  Pemeliharaan sistem rutin, *performance tuning*, dan prosedur
+                  *re-imaging OS* komputer user.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer
+      class="border-t border-brandBorder py-8 bg-brandDark text-center font-mono text-xs text-slate-500"
+    >
+      <p>
+        © 2026 Zidan Fauzan Raffi. Hosted on Local HomeLab via
+        <span class="text-brandBlue">Cloudflare Tunnel</span>
+      </p>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
